@@ -1,0 +1,4 @@
+# Fanora — development starter
+Run `npm install`, copy `.env.example` to `.env.local`, enter your Supabase project URL and public anon key, execute `schema.sql` in a fresh Supabase project's SQL editor, then `npm run dev`. Configure Supabase Auth redirect URLs for localhost and your Vercel deployment. Import the repository in Vercel and set the same environment variables.
+
+This starter includes public browsing, email magic-link authentication, uploads, exact SHA-256 duplicate checks, attribution, fandom browsing, character/group filtering and browser-local saved artwork. No sample artwork is redistributed. Not production-ready: client-side upload checks can be bypassed; add server-side validation, rate limits, moderation, copyright reporting, perceptual similarity, canonical taxonomy, revision histories and account-synced collections before public launch. No deployment or integration tests have been performed.
